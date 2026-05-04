@@ -1,0 +1,95 @@
+Week01 Review:
+	Topics:
+		Core javaScript
+
+    AI Tools:
+        Perplexity
+        Tabnine/GitHub Copilot
+
+    Asynchronious Programming:
+            Promises
+            Async & Await
+
+
+Promise: Future value/error (50/50)
+    represnts a value that will be availabe now or the fiture or never.
+
+
+
+Task01: 10s
+    step1: Makes a promise to return the value ==> promise object
+    step2
+    step3
+    step4
+    step5 return value
+
+Task02: 7s
+    step1
+    step2
+    step3: needs the value of task01 =====> await for the promise to be resolved
+    step4
+
+Task03: 6s
+    step1
+    step2: needs the value of task01 =====> await for the promise to be resolved
+    step3
+
+Task04: 5s
+    step1
+    step2: needs the value of task01 =====> await for the promise to be resolved
+    step3
+   
+
+
+
+
+
+support team: support@cydeo.com
+
+
+Interpreter: Translates the source code to binary during the runtime
+    JavaScript, Python
+    dynamic typing ====> No type checking and no type safety
+
+Compiler: Translates the source code to binary during the compiler
+    C, C++, Java, C#, TypeScript
+    static typing 
+
+    Java:
+        int variableName;
+        String variableName;
+        boolean variableName;
+
+
+
+
+===========================================
+
+
+Page Object Module: creating page class fo each web page of the application to store page elements and actions
+
+class BasePage{
+    common features
+}
+
+
+Class LogInPage extends BasePage{
+
+
+}
+
+class HomePage extends BasePage{
+
+
+}
+
+class CheckoyutPage extends BasePage{
+
+}
+
+...
+
+
+
+
+
